@@ -1,0 +1,513 @@
+@import url('https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Molle&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root 
+{
+    --primary-color: #EEE5C2; 
+    --background-color: #FAD564;
+    --dark-color: #1b475d;
+}
+
+html{
+    font-size: 62.5%;
+    font-family: 'PT Serif', serif;
+    scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*UTILIDARIEDADES*/
+.container{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+/*Header SABIRNA RECUERDA QUE LE CAMBIASTE EL NOMBREE*/
+
+.container-hero{
+    background-color: var(--background-color);
+}
+
+.hero{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    position: relative;
+}
+
+.contenido-support{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.contenido-support span{
+    font-size: 2rem;
+    color: var(--dark-color);
+}
+
+.content-curtomer-support{
+    display: flex;
+    flex-direction: column;
+    font-size: 2.3rem;
+
+}
+
+.content-curtomer-support span{
+    font-size: 2.5rem;
+}
+
+
+
+
+.container-logo h1 a{
+    text-decoration: none;
+    color: var(--dark-color);
+    font-size: 6rem;
+    font-family: 'Mea Culpa', cursive;
+    letter-spacing: -1px;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-navbar{
+    background-color:var(--primary-color);
+    border-bottom: 3px solid var(--dark-color);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .fa-bars{
+    display: none;
+
+}
+
+.menu{
+    display: flex;
+    gap: 2rem
+
+}
+
+.menu li{
+    list-style: none;
+}
+
+.menu a{
+    text-decoration: none;
+    font-size: 1.3rem;
+    color: var(--dark-color);
+    font-weight: 650;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.menu a::after{
+    content: '';
+    width: 1.5rem;
+    height: 1px;
+    background-color: var(--background-color);         /* dstribucion del menu*/
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    opacity: 0;
+    transition: all 2.8 ease;
+}
+ 
+.menu a:hover::after{
+    opacity: 1;
+}
+
+
+.menu a:hover{
+    color:aliceblue     /* color de coso de info menu*/
+}
+
+
+.form-search{
+    height: 4.4rem;
+    background-color: var(--primary-color);
+    position: relative;
+    left: 80%;
+    align-items: center;
+    display: flex;
+    border-radius: 2rem;
+    overflow: hidden;
+}
+
+.form-search input{
+    outline: none;
+    font-family: PT serif;
+    border: none;
+    width: 13rem;
+    font-size: 1.5rem;
+    padding: 0 2rem;
+    color:#1b475d;
+    cursor: pointer;
+}
+
+.form-search input::-webkit-search-cancel-button{
+    appearance: none;
+}
+
+.form-search .btn-search{
+    border: none;
+    background-color: var(--primary-color);
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 0,5rem;
+
+}
+
+.btn-search{
+    font-size: 2rem;
+    color: var(--dark-color)
+}
+
+
+/* LO DE ABAJO ES la info ok :)*/
+
+
+.seccion-contenido {
+    min-height: 85vh;  /* Obliga a cada sección a ocupar casi toda la pantalla */
+    padding: 6rem 0;   /* Separa cada bloque con 60px arriba y abajo */
+    border-bottom: 3px solid var(--dark-color);
+    scroll-margin-top: 6rem;
+    background-color: #f4e46c91;
+    display: grid;
+    place-items: center;
+    padding: 10rem 4rem;
+    
+
+
+    
+}
+
+.seccion-contenido h2 {
+    font-size: 3.6rem;    /* Título principal de cada sección (36px) */
+    margin-bottom: 2rem;
+    color: var(--dark-color);
+}
+
+
+.seccion-contenido p {
+    font-size: 1.8rem;    /* Párrafos más grandes (18px) */
+    line-height: 1.7;     /* Más espacio entre líneas para que no se vea apretado */
+    max-width: 80ch;
+}
+
+
+/* Esto es de lo de estudios*/
+
+.subtitulo-seccion {
+    margin-bottom: 2.5rem;
+    color: var(--dark-color);
+}
+
+.estudio-tabs {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+    margin-top: 2rem;
+}
+
+
+.estudio-sidebar {
+    display: flex;
+    flex-direction: column; 
+    width: 28rem;           
+    flex-shrink: 0;         
+    background-color: var(--primary-color);
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 2px solid var(--dark-color);
+}
+
+
+.tab-btn {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(27, 71, 93, 0.2);
+    padding: 1.6rem 2rem;
+    text-align: left;
+    font-family: 'PT Serif', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--dark-color);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+.tab-btn:last-child {
+    border-bottom: none;
+}
+
+
+.tab-btn:hover {
+    background-color: rgba(250, 213, 100, 0.5); /* Amarillo suave al pasar el cursor */
+}
+
+
+.tab-btn.active {
+    background-color: var(--dark-color);
+    color: var(--primary-color);
+}
+
+
+.estudio-paneles {
+    flex: 1; /* Ocupa todo el ancho restante a la derecha */
+    background-color: #ffffff;
+    border: 2px solid var(--dark-color);
+    border-radius: 1rem;
+    padding: 3rem;
+    min-height: 28rem;
+}
+
+
+.tab-panel {
+    display: none;
+}
+
+
+.tab-panel.active {
+    display: block;
+}
+
+.tab-panel h3 {
+    font-size: 2.4rem;
+    color: var(--dark-color);
+    margin-bottom: 1.5rem;
+}
+
+.tab-panel p,
+.tab-panel li {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.tab-panel ul {
+    padding-left: 2rem;
+}
+
+@media (max-width: 768px) {    /* Ajustes para pantallas más pequeñas */
+    .estudio-tabs {
+        flex-direction: column;
+    }
+
+    .estudio-sidebar {
+        width: 100%;
+    }
+}
+
+
+/*diseno cajas de teto*/
+.caja-info{
+    background-color: #ffff;
+    margin: 20px;
+     padding: 8rem 10rem;
+     max-width: 600px;
+    border-radius: 20px;
+     border: 1px solid #ffff;
+     min-width: 280px;
+    display: grid;
+    place-items: center;
+    width: 100%;          
+    min-height: 45rem;
+    max-width: 120rem;
+    border: 2px solid var(--dark-color);
+    border-radius: 20px;
+}
+
+.diseno-caja-info{
+   width: 100%;
+    color: var(--dark-color);
+    font-family: 'PT Serif', serif;
+}
+
+
+.periodico-header {
+    text-align: center;
+    border-top: 2px solid var(--dark-color);
+    border-bottom: 2px solid var(--dark-color);
+    padding: 1.5rem 0;
+    margin-bottom: 2.5rem;
+    display: grid;
+    place-items: center;
+}
+
+.datos-tipo-periodico {
+    font-size: 1.2rem;
+    letter-spacing: 0.2rem; 
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.periodico-titulo {
+    font-size: 3.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.periodico-subtitulo {
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+.periodico-columnas {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 2 partes a la izquierda, 1 parte a la derecha */
+    gap: 3rem;
+}
+
+.articulo-principal {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+
+}
+
+
+.articulo-secundario {
+    border-bottom: 1px solid rgba(27, 71, 93, 0.3);
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.caja-info-secundario {
+    background-color: var(--background-color);
+    margin: 20px;
+    padding: 10px;
+    max-width: 600px;
+    border-radius: 20px;
+    border: 1px solid var(--background-color);
+    min-width: 280px;
+
+}
+
+.imagen-articulo {
+    margin-bottom: 2rem 0 ;
+    width: 40%;
+    float: right;
+}
+
+.imagen-articulo img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    padding: 4rem;
+    margin: -3rem 0 1.5rem 2.5rem;
+}
+
+@media (max-width: 768px) {
+    .foto-periodico {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 1.5rem 0;
+    }
+}
+
+/*Servicios*/
+
+
+
+.filas-cajas {
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    gap: 2.5rem;              
+    width: 100%;
+    padding: 2rem 4rem;
+    box-sizing: border-box;
+    flex-direction: row;          
+}
+
+
+.caja-izquierda {
+    background-color: var(--primary-color);
+    border-radius: 1rem;
+    border: 2px solid var(--dark-color);
+    margin: 0;      
+    width: 60rem;          
+    flex: 2;
+    padding: 2rem;          
+    box-sizing: border-box;
+
+}
+.caja-derecha {
+    background-color: var(--primary-color);
+    border-radius: 1rem;
+    border: 2px solid var(--dark-color);
+    padding: 4rem 10rem;
+    margin: 12px;   
+}          
+
+.contenedor-calendario {
+    width: 100%;
+    margin-top: 1.5rem;
+    border-radius: 0.8rem;
+    overflow: hidden; 
+    border: 1px solid var(--dark-color);
+}
+
+.contenedor-calendario iframe {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+}
+
+
+#services .caja-info {
+    min-height: 100rem;
+    margin: 40px;
+    padding: 8rem 14rem;
+}
+ 
+/*ESI*/
+
+.columna {
+    display: table-column;
+    flex-direction:column-reverse  /*aun no hago el coso en el html*/
+
+}
+
+
+
+
+/* CONTENDORES*/
+/* max-width= el ancho maximo que va a ocupar en la pantalla (maximo de 120rem o 1200px)
+margin= centra la caja y el contenido que tenga, con el pirmer valor 0px indica cuanta distancia hay
+entre cada elemento y el segundo auto hace que quede centrado en la pantalla. 
+padding = crea un margen de distancias entre elementos fuera de la caja, el primer valor
+indica distancia de arriba a abajo y el segundo con #rem hacia los lados.
+display= define el comportamiento de la caja y le dice al computador la prioridad de este,
+puede tener como indicaciones 
+block; el cual hace que los otros elementos de la caja vayan abajo de esta y la 
+caja ocupe todo el ancho disponible 
+inline; la caja se ubica al lado de los otros elementos ocupando el ancho de su tipo de texto (h1,h2,h3/p)
+inline-block; se coloca al lado de otro elemento pero podemos editar sus dimensiones (ancho y ubicacion)
+ none; desaparece un elemento en la pantalla sirve para ocultar los contenidos en un menu
+ flex; alinea los elementos en una sola linea horizontal 
+ flex-direction: column aliniea los elementos en una linea vertical
+ grid; tipo cuadricula organiza los elementos en filas y columnas al mismo tiempo
+ 
+ gap otra forma de agregar distancias con #rem el primer valor en horizontal y el segundo en vertical.
+
+ opacity sirve para la transparencia 
+ trasition 
+
+
+
